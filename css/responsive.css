@@ -1,0 +1,209 @@
+/* ============================================================
+   THERAIDHANS — Luxury Mandala Art by Shreyy
+   Responsive Stylesheet (responsive.css)
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   LARGE DESKTOP (≥ 1400px)
+   ------------------------------------------------------------ */
+@media (min-width: 1400px) {
+  :root {
+    --container-max: 1360px;
+  }
+}
+
+
+/* ------------------------------------------------------------
+   TABLET & SMALL LAPTOP (≤ 992px)
+   ------------------------------------------------------------ */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 0 var(--space-md);
+  }
+
+  .values-grid,
+  .artist-soul-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bespoke-intro-grid,
+  .journal-featured-card,
+  .philosophy-grid,
+  .order-grid,
+  .artist-photo-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .philosophy-section--reverse .philosophy-text,
+  .philosophy-section--reverse .philosophy-visual {
+    order: initial;
+  }
+
+  .collection-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .collection-gallery .gallery-item--featured {
+    grid-column: span 2;
+  }
+
+  .collection-gallery .gallery-item--tall {
+    grid-row: span 1;
+    aspect-ratio: 4 / 5;
+  }
+
+  .journal-articles-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ------------------------------------------------------------
+   MOBILE LANDSCAPE / SMALL TABLET (≤ 768px)
+   ------------------------------------------------------------ */
+@media (max-width: 768px) {
+  .page-hero {
+    min-height: 40vh;
+    padding: calc(var(--nav-height) + var(--space-xl)) var(--space-md) var(--space-xl);
+  }
+
+  .process-step {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .process-motif {
+    justify-content: flex-start;
+  }
+
+  .bespoke-steps {
+    padding-left: 48px;
+  }
+
+  .bespoke-steps::before {
+    left: 16px;
+  }
+
+  .bespoke-step-num {
+    left: -48px;
+    width: 34px;
+    height: 34px;
+    font-size: 0.8rem;
+  }
+
+  .process-timeline {
+    padding-left: 52px;
+  }
+
+  .process-timeline::before {
+    left: 18px;
+  }
+
+  .process-number {
+    left: -52px;
+    width: 38px;
+    height: 38px;
+    font-size: 0.82rem;
+  }
+}
+
+
+/* ------------------------------------------------------------
+   MOBILE PORTRAIT (≤ 576px)
+   ------------------------------------------------------------ */
+@media (max-width: 576px) {
+  .navbar {
+    padding: 0 var(--space-sm);
+  }
+
+  .nav-logo {
+    font-size: 1.05rem;
+    letter-spacing: 0.16em;
+  }
+
+  h1 {
+    font-size: clamp(1.9rem, 8vw, 2.5rem);
+    letter-spacing: 0.1em;
+  }
+
+  h2 {
+    font-size: clamp(1.45rem, 6vw, 1.9rem);
+    letter-spacing: 0.08em;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    padding: 15px 24px;
+  }
+
+  .values-grid,
+  .artist-soul-grid,
+  .collection-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-gallery .gallery-item--featured {
+    grid-column: span 1;
+    aspect-ratio: 4 / 5;
+  }
+
+  .collection-filters {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .gallery-filter-btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .artwork-overlay {
+    opacity: 1;
+    background: linear-gradient(
+      180deg,
+      rgba(11, 9, 9, 0) 45%,
+      rgba(11, 9, 9, 0.9) 100%
+    );
+  }
+
+  .order-form-wrap,
+  .order-info,
+  .journal-featured-card,
+  .journal-article-card,
+  .bespoke-custom-list,
+  .about-name-box {
+    padding: var(--space-md);
+  }
+
+  .faq-question {
+    gap: var(--space-sm);
+    padding: 20px 4px;
+  }
+
+  .faq-text {
+    font-size: 0.95rem;
+  }
+
+  .faq-answer p {
+    padding: 0 4px 20px 32px;
+  }
+
+  .artist-diary-entry p {
+    font-size: 1.15rem;
+  }
+
+  blockquote {
+    padding: var(--space-sm) var(--space-md);
+    font-size: 1.12rem;
+  }
+
+  .svg-decoration {
+    opacity: 0.5;
+    transform: scale(0.75);
+  }
+}
